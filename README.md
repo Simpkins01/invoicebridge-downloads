@@ -6,10 +6,11 @@ This is MN8 AI's official distribution repository for the proprietary InvoiceBri
 
 ## Download and install
 
-- [View published releases and SHA-256 checksums](https://github.com/Simpkins01/invoicebridge-downloads/releases). Choose the Windows x64 ZIP from the release assets, not GitHub's generated source-code ZIP.
-- [Product, interactive demo, pricing and installation guide](https://mn8-ai.com.au/products/invoicebridge).
+- **Recommended: [InvoiceBridge 1.1.1 Early Access for Windows x64](https://github.com/Simpkins01/invoicebridge-downloads/releases/tag/v1.1.1-early-access).** Select the Windows ZIP and SHA-256 checksum from Assets, not GitHub's generated source-code ZIP. This release supersedes 1.1.0.
+- [Download the 1.1.1 Windows installer package](https://github.com/Simpkins01/invoicebridge-downloads/releases/download/v1.1.1-early-access/InvoiceBridge-EarlyAccess-Windows-x64-1.1.1.zip) (128.8 MB).
+- [Product, interactive demo, pricing and installation guide](https://mn8-ai.com.au/products/invoicebridge#installation).
 - Verify the package SHA-256 against the published checksum, extract the ZIP and read `QUICK-START.txt` before running the installer. The early-access installer is unsigned; if your workplace security policy does not permit it, contact MN8 rather than bypassing controls.
-- Start with a local isolated AccountRight test company file in Review mode. No licence key is bundled. Trial customers receive their individual key via the Stripe checkout confirmation page.
+- Start with a local isolated AccountRight test company file in Review mode. No licence key is bundled. Trial customers receive their individual key via the Stripe checkout confirmation page. Invoice input, review edits, automation and posting require activation. Install first to check the application opens; complete the card-required trial checkout before processing invoices.
 
 ## Early-access trial
 
