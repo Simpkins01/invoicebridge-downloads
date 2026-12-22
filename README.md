@@ -14,7 +14,7 @@ This is MN8 AI's official distribution repository for the proprietary InvoiceBri
 
 ## Early-access trial
 
-7 days free (card required), then A$49/month unless cancelled. Includes 50 successful postings per month; A$0.75 per extra successful posting, GST inclusive. Live-environment validation is ongoing. Do not enable automatic posting in a production company file until your workflow and controls have been validated.
+7 days free (card required), then A$49/month (GST inclusive) unless cancelled; includes 50 successful postings per month, then A$0.75 (GST inclusive) per additional successful posting. Live-environment validation is ongoing. Do not enable automatic posting in a production company file until your workflow and controls have been validated.
 
 [Manage or cancel your subscription](https://billing.stripe.com/p/login/28E5kD4i2ad0eDu1i96J200) using the email used at checkout. For installation or licence assistance, contact info@mn8-ai.com.au.
 
